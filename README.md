@@ -1,0 +1,2 @@
+# muj-sklad-scanner
+Sklad
